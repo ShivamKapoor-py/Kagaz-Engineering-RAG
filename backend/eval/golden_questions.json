@@ -1,0 +1,8 @@
+{
+  "questions": [
+    {"question":"What is an API rate limit?","expected_terms":["rate","limit"]},
+    {"question":"What does CI stand for?","expected_terms":["continuous","integration"]},
+    {"question":"Why are automated tests used before deployment?","expected_terms":["test","regression"]},
+    {"question":"What is a vector database used for in RAG?","expected_terms":["vector","embedding"]}
+  ]
+}
