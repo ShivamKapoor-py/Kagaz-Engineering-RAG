@@ -3,10 +3,12 @@ uvicorn[standard]==0.34.0
 python-multipart==0.0.20
 pydantic-settings==2.7.1
 sqlalchemy==2.0.37
-qdrant-client==1.13.2
-sentence-transformers==3.4.1
+psycopg[binary]==3.2.4
+pgvector==0.3.6
 rank-bm25==0.2.2
 pypdf==5.2.0
 python-docx==1.1.2
 google-genai>=1.0.0
 numpy==2.2.2
+pytest==8.3.4
+httpx==0.28.1
